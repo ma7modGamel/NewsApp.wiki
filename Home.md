@@ -1,0 +1,1 @@
+![splash](https://github.com/ma7modGamel/NewsApp/blob/master/SplashScrean.PNG)
