@@ -1,1 +1,1 @@
-![splash](https://github.com/ma7modGamel/NewsApp/blob/master/SplashScrean.PNG) ![RecyclerView](https://github.com/ma7modGamel/NewsApp/blob/master/Screan2.PNG)
+![splash](https://github.com/ma7modGamel/NewsApp/blob/master/SplashScrean.PNG) ![RecyclerView](https://github.com/ma7modGamel/NewsApp/blob/master/Screan2.PNG) ![shearsPrefrances](https://github.com/ma7modGamel/NewsApp/blob/master/Screan3.PNG) ![gotoLink](https://github.com/ma7modGamel/NewsApp/blob/master/Screan4.PNG)
